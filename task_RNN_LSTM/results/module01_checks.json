@@ -1,0 +1,16 @@
+{
+  "case_and_punctuation": true,
+  "expected_token_ids": true,
+  "unknown_word_maps_to_UNK": true,
+  "one_hot_rows_sum_to_one": true,
+  "hidden_and_output_shapes": true,
+  "finite_bounded_hidden_values": true,
+  "zero_first_recurrent_term": true,
+  "bag_of_words_discards_order": true,
+  "zero_recurrence_same_final_token": true,
+  "prefix_influences_seeded_rnn": true,
+  "independent_sentences_reset": true,
+  "same_prefix_same_first_state": true,
+  "empty_input_rejected": true,
+  "invalid_token_id_rejected": true
+}

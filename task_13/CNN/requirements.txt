@@ -1,0 +1,7 @@
+# Run from this folder with: python -m pip install -r requirements.txt
+# The notebook uses PyTorch so its fixed Sobel filters are genuine CNN Conv2D kernels.
+torch>=2.8
+numpy>=2.2
+Pillow>=11.3
+matplotlib>=3.10
+jupyter>=1.1
