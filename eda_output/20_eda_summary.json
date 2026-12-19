@@ -1,0 +1,51 @@
+{
+  "rows": 93314,
+  "columns": 33,
+  "exact_duplicate_rows": 0,
+  "missing_pct_by_column": {
+    "published_time_raw": 100.0,
+    "author_raw": 100.0,
+    "author": 100.0,
+    "published_time": 100.0,
+    "published_at_utc": 100.0,
+    "published_date_utc": 100.0,
+    "author_clean": 100.0,
+    "publish date": 0.0,
+    "title_raw": 0.0,
+    "news_url": 0.0,
+    "title": 0.0,
+    "content": 0.0,
+    "title_clean": 0.0,
+    "content_raw": 0.0,
+    "news_url_raw": 0.0,
+    "content_clean": 0.0,
+    "url_valid": 0.0,
+    "news_url_clean": 0.0,
+    "domain": 0.0,
+    "title_char_count": 0.0,
+    "content_char_count": 0.0,
+    "content_word_count": 0.0,
+    "possible_block_or_paywall": 0.0,
+    "title_too_short": 0.0,
+    "content_too_short": 0.0,
+    "is_exact_duplicate": 0.0,
+    "is_duplicate_url": 0.0,
+    "reject_for_nlp": 0.0
+  },
+  "duplicate_stats": {
+    "exact_duplicate_rows": 0,
+    "duplicate_url_rows": 670,
+    "duplicate_title_rows": 11273,
+    "duplicate_content_rows": 7496
+  },
+  "suspicious_candidates": 1197,
+  "detected_fields": {
+    "url": "news_url_clean",
+    "title": "title_clean",
+    "content": "content_clean",
+    "published": "published_at_utc",
+    "author": "author_clean",
+    "domain": "domain"
+  },
+  "outputs_directory": "I:\\Amazon\\Playwright\\eda_output"
+}

@@ -1,7 +1,15 @@
+# Ignore CSV files
 *.csv
+
+# Ignore environment files
 .env
 .env.*
-.venv/
-venv/
+
+# Python
 __pycache__/
 *.pyc
+.venv/
+venv/
+
+# Outputs
+outputs/

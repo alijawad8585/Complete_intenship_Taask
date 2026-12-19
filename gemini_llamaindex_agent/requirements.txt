@@ -1,0 +1,4 @@
+llama-index-core
+llama-index-llms-google-genai
+ddgs
+python-dotenv
