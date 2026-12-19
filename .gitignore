@@ -1,3 +1,23 @@
 .env
 __pycache__/
 *.py[cod]
+
+# Ignore Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignore CSVs and Outputs
+*.csv
+output/
+eda_output/
+feature_output/
+validation_output/
+preprocessed_output/
+
+# Ignore Env and Python caches
+.env
+.env.*
+venv/
+.venv/
+__pycache__/
