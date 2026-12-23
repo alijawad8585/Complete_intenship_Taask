@@ -1,3 +1,0 @@
-groq
-mcp
-python-dotenv

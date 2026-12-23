@@ -1,4 +1,3 @@
-import os
 import asyncio
 import csv
 import logging
@@ -29,7 +28,7 @@ DB_CONFIG = {
     "host": "localhost",
     "port": 5432,
     "user": "postgres",
-    "password": os.environ["DB_PASSWORD"],          # <-- Confirm your password here
+    "password": "Admin",          # <-- Confirm your password here
     "dbname": "preprocessed_tech_news_db", # NEW: Dedicated database for preprocessed data
 }
 

@@ -1,4 +1,3 @@
-import os
 import asyncio
 import argparse
 import logging
@@ -27,7 +26,7 @@ logging.getLogger("httpcore").setLevel(logging.WARNING)
 
 DB_CONFIG = {
     "host": "localhost", "port": 5432,
-    "user": "postgres", "password": os.environ["DB_PASSWORD"],   # <-- apna password
+    "user": "postgres", "password": "Admin",   # <-- apna password
     "dbname": "tech_news_db",
 }
 

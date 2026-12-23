@@ -1,4 +1,3 @@
-import os
 import psycopg2
 from psycopg2.extensions import ISOLATION_LEVEL_AUTOCOMMIT
 import pandas as pd
@@ -6,7 +5,7 @@ from sqlalchemy import create_engine
 
 # --- CONFIGURATION (Yahan apni details dalein) ---
 DB_USER = 'postgres'             # Apna PostgreSQL username dalein
-DB_PASSWORD = os.environ["DB_PASSWORD"]    # Apna PostgreSQL password dalein
+DB_PASSWORD = 'Admin'    # Apna PostgreSQL password dalein
 DB_HOST = 'localhost'            # Agar database local hai toh 'localhost' rahega
 DB_PORT = '5432'                 # Default PostgreSQL port
 NEW_DB_NAME = 'amazon_scraper_db1'# Naye database ka naam
